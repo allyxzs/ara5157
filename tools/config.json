@@ -1,0 +1,33 @@
+{
+ "n": 5157,
+ "name": "Casual Mobile Games Chronicler",
+ "function": "casual mobile games chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#e9c46a",
+ "layout": "headset",
+ "port": 51570,
+ "defaults": [
+  26.0,
+  6.5,
+  3.0,
+  7.0
+ ],
+ "result": [
+  19.5,
+  2.79,
+  26.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (casual mobile sessions)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"42\" y=\"16\" width=\"36\" height=\"78\" rx=\"10\" fill=\"none\" stroke=\"#e9c46a\" stroke-width=\"6\"/><path d=\"M54 82 h12\" stroke=\"#e9c46a\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"46\" r=\"11\" fill=\"none\" stroke=\"#e9c46a\" stroke-width=\"5\"/><path d=\"M60 40 v6 l5 4\" stroke=\"#e9c46a\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
